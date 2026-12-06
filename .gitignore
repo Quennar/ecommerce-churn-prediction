@@ -1,0 +1,25 @@
+
+# Защита от утечки паролей и мусорных файлов
+
+# Виртуальные окружения и кэш Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Секреты и переменные окружения
+.env
+
+# Локальные настройки IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Контрольные точки Jupyter Notebook
+.ipynb_checkpoints/
+
+# Промежуточные тяжелые данные (оставляем только исходный датасет и сэмплы)
+data/processed/*.csv
+data/processed/*.parquet
