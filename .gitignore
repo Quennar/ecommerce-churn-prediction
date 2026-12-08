@@ -23,6 +23,7 @@ Thumbs.db
 # Промежуточные тяжелые данные (оставляем только исходный датасет и сэмплы)
 data/processed/*.csv
 data/processed/*.parquet
+!data/processed/customer_churn_features.csv
 
 # Служебные логи CatBoost
 catboost_info/
