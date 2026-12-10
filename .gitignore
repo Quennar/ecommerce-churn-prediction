@@ -6,9 +6,8 @@ venv/
 .venv/
 __pycache__/
 *.py[cod]
-.pytest_cache/
 
-# Секреты и переменные окружения
+# Пароли и переменные окружения
 .env
 
 # Локальные настройки IDE и ОС
@@ -27,3 +26,8 @@ data/processed/*.parquet
 
 # Служебные логи CatBoost
 catboost_info/
+
+# Тестирование и отчеты о покрытии кода
+.pytest_cache/
+.coverage
+htmlcov/
