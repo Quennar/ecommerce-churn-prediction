@@ -57,3 +57,9 @@ def test_predict_validation_error():
     with TestClient(app) as client:
         response = client.post("/predict", json={"customer_id": "invalid_id"})
         assert response.status_code == 422
+
+def test_predict_empty_payload():
+    """Проверка возврата кода 400 при передаче пустого запроса без customer_id и features."""
+    with TestClient(app) as client:
+        response = client.post("/predict", json={})
+        assert response.status_code == 400
