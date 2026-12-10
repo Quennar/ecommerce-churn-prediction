@@ -101,7 +101,7 @@ class ChurnFeatureStore:
         logger.info("Из Offline Store загружено записей: %d", len(df))
         return df
 
-    def materialize_to_online(self, ttl_seconds: int = 86400) -> Optional[int]:
+    def materialize_to_online(self, ttl_seconds: int = 2592000) -> Optional[int]:
         """Материализация признаков из PostgreSQL и данных WebScraping в Redis."""
         df = self.get_offline_features()
         if df.empty:
